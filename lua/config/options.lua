@@ -26,10 +26,11 @@ opt.splitbelow = true
 opt.foldlevel = 99
 opt.foldlevelstart = 99
 
--- Use the local Wayland provider when available. On the VM, OSC 52 sends yanks
--- through SSH to the terminal on this machine instead. SSH_CONNECTION survives
--- multiplexer sessions where SSH_TTY may not.
-if vim.env.SSH_CONNECTION or vim.env.SSH_TTY then
+-- Use the local Wayland provider when available. Without a local display (on the
+-- VM over SSH, or in a herdr/tmux pane spawned by a daemon that has no SSH_* or
+-- WAYLAND_DISPLAY in its env), OSC 52 sends yanks through the terminal to this
+-- machine instead.
+if not (vim.env.WAYLAND_DISPLAY or vim.env.DISPLAY) then
   local osc52 = require('vim.ui.clipboard.osc52')
   vim.g.clipboard = {
     name = 'osc52',
