@@ -87,6 +87,7 @@ return {
   { cat = 'leader', keys = '<leader>q',  prompt = 'quit the window',       note = 'Space q' },
   { cat = 'leader', keys = '<leader>e',  prompt = 'open the file explorer', note = 'Space e = oil, the directory as an editable buffer' },
   { cat = 'leader', keys = '<leader>gg', prompt = 'open lazygit',          note = 'Space g g — the <leader>g git tree' },
+  { cat = 'leader', keys = '<leader>m',  prompt = 'toggle markdown rendering', note = 'Space m — render-markdown, this buffer only (markdown files)' },
 
   -- ────────────────────────────────────────────────────────────── splits ──
   { cat = 'splits', keys = '<C-w>o', prompt = 'open a split to the right', note = '<C-w> + the direction key (n e i o)' },

@@ -126,6 +126,7 @@ export const COMMANDS: Command[] = [
   { seq: '<C-b>', label: 'bufs ⌕', desc: 'Fuzzy-switch buffers, MRU first', modes: ['n', 'i'], cat: 'Files/Buffers', why: 'MRU sorted, so <C-b><CR> toggles to the alternate buffer.', keys: [L('b'), ...CT] },
   { seq: '<leader>e', label: 'files', desc: 'Open the file explorer (oil)', modes: ['n'], cat: 'Files/Buffers', why: 'Oil renders the directory as an editable buffer, so the motion layer keeps working.', keys: [SPACE_ID, L('e')] },
   { seq: '<leader>sw', label: 'word ⌕', desc: 'Search for the word under the cursor', modes: ['n'], cat: 'Files/Buffers', why: 'grep_string entry point next to the other finder chords.', keys: [SPACE_ID, L('s'), L('w')] },
+  { seq: '<leader>m', label: 'md view', desc: 'Toggle markdown rendering in this buffer', modes: ['n'], cat: 'Files/Buffers', why: 'render-markdown shows headings, tables and code blocks in place; m = markdown. Markdown buffers only.', keys: [SPACE_ID, L('m')] },
   { seq: '<leader>w', label: 'write', desc: 'Write this file', modes: ['n'], cat: 'Files/Buffers', why: 'Space w. Waits timeoutlen because wa shares the prefix — the price of both.', keys: [SPACE_ID, L('w')] },
   { seq: '<leader>wa', label: 'wrt all', desc: 'Write every file', modes: ['n'], cat: 'Files/Buffers', why: 'Space w a, next to write.', keys: [SPACE_ID, L('w'), L('a')] },
   { seq: '<leader>q', label: 'quit', desc: 'Quit the window', modes: ['n'], cat: 'Files/Buffers', why: 'Space q, next to the write binds.', keys: [SPACE_ID, L('q')] },
